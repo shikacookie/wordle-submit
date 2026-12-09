@@ -1,4 +1,4 @@
-# Multi-Wordle & Information Entropy Decision-Support Prototype (Stage 5)
+# Multi-Wordle & Information Entropy Decision-Support Prototype
 
 基於 **Godot 4 (.NET / C#)** 開發的多聯動猜字遊戲與決策輔助原型系統。
 
